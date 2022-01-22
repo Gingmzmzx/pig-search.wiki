@@ -14,5 +14,5 @@
 - Telegram: @gingmzmzx
 - Twitter: @gingmzmzx
 - Telephone: +1 (267) 652-1548
-- email: gingmzmzx@gmail.com
+- email: gingmzmzx@gmail.com  
 `欢迎你联系我 吐槽/骂我/反馈/赞助/装逼/或其他事`
