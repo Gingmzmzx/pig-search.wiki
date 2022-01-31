@@ -1,3 +1,3 @@
-> To be continued...
-Website: [猪比搜题](3141314.xyz)
-Telegram Group: @auto_xxqg
+> To be continued...    
+Website: [猪比搜题](3141314.xyz)  
+Telegram Group: [@auto_xxqg](t.me/auto_xxqg)
